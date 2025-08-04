@@ -11,9 +11,11 @@ A modern, real-time inventory management system built with React.js frontend and
 - **Recent activity feed** with stock movements
 - **Alert system** for low stock and critical items
 
+
 ### 🎯 **Product Management**
 - **Comprehensive product catalog** with detailed information
 - **SKU-based tracking** for unique product identification
+
 - **Category organization** with customizable classifications
 - **Pricing management** with unit price tracking
 - **Product search and filtering** capabilities
