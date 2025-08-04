@@ -1,0 +1,24 @@
+{
+  "name": "hyperlocal-inventory-backend",
+  "version": "1.0.0",
+  "description": "Backend for Hyperlocal Inventory Dashboard",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "setup": "node src/setupDB.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["inventory", "dashboard", "nodejs", "express", "postgresql"],
+  "author": "Kartik-Dumadiya",
+  "license": "MIT"
+}
